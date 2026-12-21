@@ -1,0 +1,7 @@
+
+__pycache__/
+*.pyc
+cafe.db
+.venv/
+venv/
+.env
